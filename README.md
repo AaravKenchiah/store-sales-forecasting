@@ -1,14 +1,32 @@
-# Data Directory
+# Retail Demand Forecasting — Time Series Analysis
 
-This folder should contain the raw CSV files from the Kaggle
-**Store Sales – Time Series Forecasting** competition.
+End-to-end time series forecasting pipeline built to model retail demand 
+across stores and product families, using 3M+ rows of transactional data.
 
-Expected files:
-- `train.csv`
-- `test.csv`
-- `stores.csv`
-- `oil.csv`
-- `holidays_events.csv`
-- `transactions.csv`
+## Overview
+Retail demand forecasting is a core challenge in supply chain and inventory 
+management. This project benchmarks multiple forecasting approaches — from 
+naive baselines to gradient boosting — to understand what drives forecast 
+accuracy in a multi-store, multi-SKU setting.
 
-These files are not included in the repository due to Kaggle’s data usage policy.
+## What's in this repo
+- Full feature engineering pipeline (lag features, rolling statistics, 
+  calendar effects, external signals)
+- Model implementations: Naive baseline, ARIMA, Prophet, XGBoost
+- Evaluation framework using RMSE and MAE across model types
+- ~50% error reduction vs naive baseline achieved with XGBoost
+
+## Technical Stack
+- Python, Pandas, NumPy, Scikit-learn
+- Statsmodels (ARIMA), Prophet, XGBoost
+- Jupyter Notebooks
+
+## Key Findings
+- Lag features and rolling means were the strongest predictors of future demand
+- XGBoost significantly outperformed statistical models on stores with 
+  irregular sales patterns
+- Prophet handled seasonality well but struggled with high-variance SKUs
+
+## Skills Demonstrated
+Time series forecasting · Feature engineering · Model evaluation · 
+Demand planning · Python · Scikit-learn
